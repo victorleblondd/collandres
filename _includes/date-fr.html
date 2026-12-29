@@ -7,7 +7,7 @@
 {%- assign _m = include.date | date: "%-m" | minus: 1 -%}
 {%- assign _w = include.date | date: "%w" | plus: 0 -%}
 {%- assign _d = include.date | date: "%-d" -%}
-{%- if _d == "1" -%}{%- assign _d = "1er" -%}{%- endif -%}
+{%- if _d == "1" -%}{%- assign _d = "1<sup>er</sup>" -%}{%- endif -%}
 {%- if include.mois_seul -%}
 {{- _mois[_m] }} {{ include.date | date: "%Y" -}}
 {%- else -%}

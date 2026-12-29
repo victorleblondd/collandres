@@ -16,10 +16,10 @@
   <li class="agenda-item" data-fin="{{ fin }}">
     <time class="agenda-jour" datetime="{{ ev.date }}"><span class="agenda-num">{{ ev.date | date: "%-d" }}</span><span class="agenda-mois">{{ _mois[_m] }}</span></time>
     <div class="agenda-texte">
-      <p class="agenda-quand">{{ ev.quand }}{% if ev.heure %}, {{ ev.heure }}{% endif %}</p>
-      <h3 class="agenda-titre">{% if ev.lien %}<a href="{{ ev.lien | relative_url }}">{{ ev.titre }}</a>{% else %}{{ ev.titre }}{% endif %}</h3>
+      <p class="agenda-quand">{% include typo.html texte=ev.quand %}{% if ev.heure %}, {% include typo.html texte=ev.heure %}{% endif %}</p>
+      <h3 class="agenda-titre">{% if ev.lien %}<a href="{{ ev.lien | relative_url }}">{% include typo.html texte=ev.titre %}</a>{% else %}{% include typo.html texte=ev.titre %}{% endif %}</h3>
       {%- if ev.detail or ev.lieu %}
-      <p class="agenda-detail">{{ ev.detail }}{% if ev.detail and ev.lieu %} {% endif %}{% if ev.lieu %}<span class="agenda-lieu">{% include icone.html nom="lieu" %}{{ ev.lieu }}</span>{% endif %}</p>
+      <p class="agenda-detail">{% if ev.detail %}{% include typo.html texte=ev.detail %}{% endif %}{% if ev.detail and ev.lieu %} {% endif %}{% if ev.lieu %}<span class="agenda-lieu">{% include icone.html nom="lieu" %}{{ ev.lieu }}</span>{% endif %}</p>
       {%- endif %}
     </div>
   </li>

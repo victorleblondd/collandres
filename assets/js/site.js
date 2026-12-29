@@ -62,6 +62,14 @@
     });
     var vide = liste.nextElementSibling;
     if (vide && vide.hasAttribute('data-agenda-vide')) { vide.hidden = visibles !== 0; }
+    /* Accueil : plus aucun rendez-vous, la rubrique disparaît (et les fonds des suivantes s'inversent) */
+    var rubrique = visibles === 0 && liste.closest('[data-section-agenda]');
+    if (rubrique) {
+      rubrique.hidden = true;
+      for (var s = rubrique.nextElementSibling; s; s = s.nextElementSibling) {
+        if (s.classList.contains('section')) { s.classList.toggle('section--teintee'); }
+      }
+    }
   });
 
   /* ----- Horaires : met en évidence le jour en cours (couleur et mention « aujourd'hui ») ----- */

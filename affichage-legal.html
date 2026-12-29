@@ -51,6 +51,7 @@ description: "Affichage légal de la commune de Collandres : arrêtés, comptes 
   {%- assign type_nom = d.type -%}
   {%- for t in al.types -%}{%- if t.code == d.type -%}{%- assign type_nom = t.nom -%}{%- endif -%}{%- endfor -%}
   {%- assign lien = "/documents/affichage-legal/" | append: d.pdf | relative_url %}
+  {%- capture titre_acte -%}{% include typo.html texte=d.titre %}{%- endcapture %}
   <article class="acte acte--{{ d.type }}"{% if d.numero %} id="{{ d.numero | slugify }}"{% endif %} data-type="{{ d.type }}" data-annee="{{ annee }}">
     <div class="avis-meta">
       <span class="etiquette etiquette--neutre">{{ type_nom }}</span>
@@ -59,14 +60,14 @@ description: "Affichage légal de la commune de Collandres : arrêtés, comptes 
       <span class="acte-numero">n°&nbsp;{{ d.numero }}</span>
       {%- endif %}
     </div>
-    <h3 class="avis-titre">{{ d.titre }}</h3>
+    <h3 class="avis-titre">{{ titre_acte }}</h3>
     {%- if d.resume %}
-    <p class="avis-resume">{{ d.resume }}</p>
+    <p class="avis-resume">{% include typo.html texte=d.resume %}</p>
     {%- endif %}
-    <p class="avis-actions"><a class="bouton bouton--pdf" href="{{ lien }}" target="_blank" rel="noopener">{% include icone.html nom="document" %}Ouvrir le document (PDF)<span class="visuellement-cache">, {{ d.titre }}, nouvel onglet</span></a></p>
+    <p class="avis-actions"><a class="bouton bouton--pdf" href="{{ lien }}" target="_blank" rel="noopener">{% include icone.html nom="document" %}Ouvrir le document (PDF)<span class="visuellement-cache">, {{ titre_acte }}, nouvel onglet</span></a></p>
     {%- if d.texte %}
     <details class="avis-texte">
-      <summary>Lire le texte du document<span class="visuellement-cache">, {{ d.titre }}</span></summary>
+      <summary>Lire le texte du document<span class="visuellement-cache">, {{ titre_acte }}</span></summary>
       <div class="avis-texte-corps">
 {{ d.texte }}
       </div>
