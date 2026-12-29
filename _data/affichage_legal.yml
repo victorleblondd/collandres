@@ -1,0 +1,136 @@
+# =====================================================================
+#  AFFICHAGE LÉGAL
+#  Le document le plus récent se place TOUT EN HAUT de la liste « documents ».
+#
+#  Ajouter un document :
+#    1. Déposer le fichier PDF dans le dossier  documents/affichage-legal/
+#       Nom conseillé : AAAA-MM-JJ-sujet-court.pdf  (sans accents ni espaces)
+#       (ou ajouter son adresse dans outils/fichiers-a-recuperer.txt : voir README.md)
+#    2. Copier le modèle ci-dessous en tête de la liste « documents », puis le remplir.
+#
+#  - date: "AAAA-MM-JJ"                date de publication (affichage)
+#    type: compte-rendu                compte-rendu, deliberation, proces-verbal,
+#                                      convocation, arrete-municipal,
+#                                      arrete-prefectoral ou divers
+#    numero: "AR_010_2026"             facultatif : sert aussi d'ancre (#ar-010-2026)
+#    titre: "Objet du document"
+#    pdf: "AAAA-MM-JJ-sujet-court.pdf"  nom exact du fichier déposé
+#    resume: "Une phrase."             facultatif
+#    texte: |                          le texte du document, en HTML simple : à remplir
+#      <p>…</p>                        quand le PDF est un scan (image sans texte lisible)
+# =====================================================================
+
+# Types de documents proposés dans le filtre (seuls les types présents s'affichent)
+types:
+  - code: compte-rendu
+    nom: "Compte rendu de séance"
+    pluriel: "Comptes rendus"
+  - code: deliberation
+    nom: "Délibérations"
+    pluriel: "Délibérations"
+  - code: proces-verbal
+    nom: "Procès-verbal"
+    pluriel: "Procès-verbaux"
+  - code: convocation
+    nom: "Convocation"
+    pluriel: "Convocations"
+  - code: arrete-municipal
+    nom: "Arrêté municipal"
+    pluriel: "Arrêtés municipaux"
+  - code: arrete-prefectoral
+    nom: "Arrêté préfectoral"
+    pluriel: "Arrêtés préfectoraux"
+  - code: divers
+    nom: "Divers"
+    pluriel: "Divers"
+
+# Années proposées dans le filtre
+annees: [2026]
+
+# Documents publiés
+documents:
+  - date: "2026-11-30"
+    type: arrete-municipal
+    numero: "AR_022_2026"
+    titre: "Fermeture temporaire de la rue du Toinou – Téléthon et marché de Noël"
+    resume: "Circulation et stationnement interdits dans la rue du Toinou, du samedi 5 au dimanche 6 décembre 2026 inclus."
+    pdf: "2026-11-30-arrete-rue-du-toinou.pdf"
+    texte: |
+      <p>Commune de Collandres – Département du Cantal – Arrondissement de Mauriac</p>
+      <p><strong>AR_022_2026 – Fermeture temporaire de la rue du Toinou – Téléthon et Marché de Noël</strong></p>
+      <p>VU le Code général des collectivités territoriales, notamment ses articles L.2212-2, L.2213-1 et L.2213-2&nbsp;;</p>
+      <p>VU le Code de la route&nbsp;;</p>
+      <p>VU l'arrêté interministériel du 24&nbsp;novembre&nbsp;1967 modifié relatif à la signalisation routière&nbsp;;</p>
+      <p>CONSIDÉRANT l'organisation du Téléthon et du Marché de Noël par le Comité des fêtes de Collandres&nbsp;;</p>
+      <p>CONSIDÉRANT qu'il convient de réglementer temporairement la circulation et le stationnement afin d'assurer la sécurité des participants, des bénévoles et du public&nbsp;;</p>
+      <p><strong>ARRÊTE</strong></p>
+      <p><strong>Article 1 – Circulation et stationnement</strong></p>
+      <p>La circulation et le stationnement de tous les véhicules seront interdits sur l'ensemble de la rue du Toinou, du samedi 5&nbsp;décembre au dimanche 6&nbsp;décembre&nbsp;2026 inclus, à l'occasion du Téléthon et du Marché de Noël.</p>
+      <p>Cette interdiction ne s'applique pas aux véhicules de secours et d'intervention.</p>
+      <p><strong>Article 2 – Signalisation et sécurité</strong></p>
+      <p>La mise en place et le retrait des barrières et de la signalisation réglementaire seront assurés par le Comité des fêtes, en coordination avec la commune.</p>
+      <p>L'accès des services de secours devra être garanti à tout moment.</p>
+      <p><strong>Article 3 – Exécution</strong></p>
+      <p>Le présent arrêté sera publié conformément à la réglementation en vigueur et transmis aux personnes et services concernés pour exécution.</p>
+      <p>À Collandres, le 30/11/2026. Le Maire, Aurélien Vidal.</p>
+
+  - date: "2026-11-30"
+    type: arrete-municipal
+    numero: "AR_021_2026"
+    titre: "Réglementation temporaire du stationnement et de la circulation – Travaux Enedis – Le Bourg"
+    resume: "Travaux de raccordement électrique souterrain dans le bourg, du 1er au 30 décembre 2026 inclus."
+    pdf: "2026-11-30-arrete-travaux-enedis-bourg.pdf"
+    texte: |
+      <p>Commune de Collandres – Département du Cantal – Arrondissement de Mauriac</p>
+      <p><strong>AR_021_2026 – Réglementation temporaire du stationnement et de la circulation – Travaux ENEDIS – Le Bourg</strong></p>
+      <p>VU le Code général des collectivités territoriales, notamment ses articles L.2212-2, L.2213-1 et L.2213-2&nbsp;;</p>
+      <p>VU le Code de la route&nbsp;;</p>
+      <p>VU le Code de la voirie routière&nbsp;;</p>
+      <p>VU l'arrêté interministériel du 24&nbsp;novembre&nbsp;1967 modifié relatif à la signalisation routière&nbsp;;</p>
+      <p>VU la demande de la société CONSTRUCTEL, intervenant pour le compte d'ENEDIS, référencée sous le numéro 803747524&nbsp;;</p>
+      <p>CONSIDÉRANT que les travaux de raccordement électrique nécessitent de réglementer temporairement le stationnement et la circulation afin d'assurer la sécurité des usagers et du personnel intervenant&nbsp;;</p>
+      <p><strong>ARRÊTE</strong></p>
+      <p><strong>Article 1 – Nature et durée des travaux</strong></p>
+      <p>La société CONSTRUCTEL, intervenant pour le compte d'ENEDIS, est autorisée, sous réserve des autorisations de voirie nécessaires, à réaliser des travaux de terrassement et de raccordement électrique souterrain au lieu-dit Le Bourg, du 1<sup>er</sup> au 30&nbsp;décembre&nbsp;2026 inclus.</p>
+      <p><strong>Article 2 – Stationnement et circulation</strong></p>
+      <p>Le stationnement sera interdit au droit du chantier, à l'exception des véhicules nécessaires à la réalisation des travaux.</p>
+      <p>La circulation pourra être ponctuellement restreinte en fonction des besoins du chantier, sans fermeture totale de la voie.</p>
+      <p>L'accès des riverains et des services de secours devra être maintenu.</p>
+      <p>Ces restrictions s'appliqueront uniquement pendant la durée nécessaire aux travaux et à la sécurisation du chantier.</p>
+      <p><strong>Article 3 – Signalisation et remise en état</strong></p>
+      <p>La signalisation réglementaire, la sécurisation du chantier et la remise en état du domaine public seront assurées par la société CONSTRUCTEL, à ses frais et sous sa responsabilité.</p>
+      <p><strong>Article 4 – Exécution</strong></p>
+      <p>Le présent arrêté sera publié conformément à la réglementation en vigueur et transmis à la société CONSTRUCTEL, à la gendarmerie, au SDIS et, le cas échéant, au gestionnaire de la voirie concernée.</p>
+      <p>À Collandres, le 30/11/2026. Le Maire, Aurélien Vidal.</p>
+
+  - date: "2026-10-04"
+    type: arrete-municipal
+    numero: "AR_016_2026"
+    titre: "Réglementation temporaire de la circulation – Travaux d'implantation de poteaux de réseaux télécoms"
+    resume: "À Lagarde-E, au lieu-dit La Morel et rue des Montagnes, du 6 octobre 2026 au 3 février 2027 inclus : circulation maintenue, en alternat manuel."
+    pdf: "2026-10-04-arrete-poteaux-telecoms.pdf"
+    texte: |
+      <p>Commune de Collandres – Département du Cantal – Arrondissement de Mauriac</p>
+      <p><strong>AR_016_2026 – Réglementation temporaire de la circulation – Travaux d'implantation de poteaux de réseaux télécoms</strong></p>
+      <p>Lagarde-E – lieu-dit La Morel – rue des Montagnes</p>
+      <p>Le Maire de la commune de Collandres,</p>
+      <p>VU le Code général des collectivités territoriales, notamment ses articles L.&nbsp;2213-1 et suivants&nbsp;;</p>
+      <p>VU le Code de la route, notamment ses dispositions relatives aux pouvoirs de police de la circulation et à la signalisation routière&nbsp;;</p>
+      <p>VU l'instruction interministérielle sur la signalisation routière, notamment les dispositions relatives à la signalisation temporaire&nbsp;;</p>
+      <p>VU la demande présentée par la SARL 3P-C (…), chargée de travaux d'implantation de poteaux de réseaux télécoms pour le compte de NGE&nbsp;;</p>
+      <p>CONSIDÉRANT que ces travaux nécessitent de réglementer temporairement la circulation afin d'assurer la sécurité des usagers et du personnel intervenant sur le chantier&nbsp;;</p>
+      <p><strong>ARRÊTE</strong></p>
+      <p><strong>Article 1 – Objet et période</strong></p>
+      <p>Du 6&nbsp;octobre&nbsp;2026 au 3&nbsp;février&nbsp;2027 inclus, pendant la durée effective des travaux, la circulation pourra être temporairement réglementée au droit des chantiers d'implantation de poteaux de réseaux télécoms situés à Lagarde-E, au lieu-dit La Morel et rue des Montagnes, sur les voies relevant du pouvoir de police du maire de Collandres.</p>
+      <p><strong>Article 2 – Circulation alternée</strong></p>
+      <p>Au droit du chantier, la circulation sera maintenue et organisée en alternat manuel, selon les besoins et l'avancement des travaux. L'alternat devra être assuré dans des conditions garantissant en permanence la sécurité des usagers et des personnels du chantier.</p>
+      <p><strong>Article 3 – Signalisation</strong></p>
+      <p>La SARL 3P-C assurera, à ses frais et sous sa responsabilité, la mise en place, le maintien, l'adaptation et le retrait de toute la signalisation temporaire réglementaire nécessaire. La signalisation devra être mise en place avant le début de toute restriction de circulation et maintenue pendant toute la durée de la gêne.</p>
+      <p><strong>Article 4 – Accès et sécurité</strong></p>
+      <p>L'accès des riverains, des véhicules de secours, des services publics et de collecte devra être maintenu autant que possible. L'entreprise prendra toutes les dispositions nécessaires pour limiter la gêne à la circulation et garantir la sécurité des piétons et des véhicules.</p>
+      <p><strong>Article 5 – Remise en état</strong></p>
+      <p>À l'issue de chaque intervention, la chaussée et ses dépendances devront être laissées propres et dégagées de tout obstacle ou matériau susceptible de présenter un danger pour les usagers.</p>
+      <p><strong>Article 6 – Exécution</strong></p>
+      <p>La SARL 3P-C, les services de la commune et les forces de l'ordre sont chargés, chacun en ce qui le concerne, de l'exécution du présent arrêté, qui sera affiché et porté à la connaissance des usagers par la signalisation réglementaire.</p>
+      <p>À Collandres, le 01/10/2026. Le Maire, Aurélien Vidal.</p>
+      <p class="note">Le nom du représentant de l'entreprise, indiqué dans l'arrêté, a été masqué sur ce site.</p>

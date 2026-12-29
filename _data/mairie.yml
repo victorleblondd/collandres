@@ -1,0 +1,35 @@
+# Coordonnées et horaires de la mairie — utilisés dans l'en-tête, le pied de page et les pages.
+# Modifier ici une seule fois : tout le site se met à jour.
+# Sources : annuaire de l'administration Service-Public (fiche « Mairie - Collandres », modifiée
+# le 27 octobre 2026) pour les coordonnées et les horaires ; la fiche « Infos pratiques » publiée
+# par la mairie le 31 août 2026 donne les mêmes coordonnées (sans horaires).
+# La base nationale des intercommunalités (Banatic) donne une adresse plus précise,
+# « 28 place du Monument » : à confirmer avec la mairie.
+
+nom: "Mairie de Collandres"
+adresse_ligne1: "Le Bourg"
+adresse_ligne2: "15400 Collandres"
+telephone: "04 71 78 03 54"
+telephone_lien: "+33471780354"
+email: "mairie.collandres@wanadoo.fr"
+
+# Horaires d'ouverture du secrétariat de mairie
+# (champs facultatifs : matin, apres_midi ; ferme: true pour un jour de fermeture)
+horaires_court: "le mardi après-midi et le mercredi"
+horaires_note: "Fermée le lundi, le mardi matin, le jeudi, le vendredi, le samedi et le dimanche."
+horaires:
+  - jour: Lundi
+    ferme: true
+  - jour: Mardi
+    apres_midi: "13 h 30 – 17 h 30"
+  - jour: Mercredi
+    matin: "8 h 30 – 12 h 30"
+    apres_midi: "13 h 30 – 17 h 30"
+  - jour: Jeudi
+    ferme: true
+  - jour: Vendredi
+    ferme: true
+  - jour: Samedi
+    ferme: true
+  - jour: Dimanche
+    ferme: true

@@ -1,0 +1,251 @@
+# =====================================================================
+#  INFOS & ALERTES DE LA MAIRIE
+#  La publication la plus récente se place TOUT EN HAUT de la liste.
+#
+#  Ajouter un avis en PDF :
+#    1. Déposer le fichier PDF dans le dossier  documents/infos-alertes/
+#       Nom conseillé : AAAA-MM-JJ-sujet-court.pdf  (sans accents ni espaces)
+#       (ou ajouter son adresse dans outils/fichiers-a-recuperer.txt : voir README.md)
+#    2. Copier le modèle ci-dessous tout en haut de la liste, puis le remplir.
+#
+#  - date: "AAAA-MM-JJ"               date de l'avis
+#    heure: "HH:MM"                   facultatif
+#    type: alerte                     alerte (rouge) ou info
+#    theme: eau                       eau, travaux (travaux et circulation), vie (services et vie locale)
+#    titre: "Titre de l'avis"
+#    resume: "Une ou deux phrases qui disent l'essentiel."
+#    pdf: "AAAA-MM-JJ-sujet-court.pdf"    facultatif : nom exact du fichier déposé
+#    bandeau_jusquau: "AAAA-MM-JJ"    facultatif : bandeau rouge sur l'accueil
+#                                     jusqu'à cette date incluse (alertes)
+#    lien: "/conseil-municipal/"      facultatif : page du site à ouvrir
+#    lien_texte: "Texte du lien"      (avec « lien »)
+#    texte: |                         le texte complet de l'avis, en HTML simple
+#      <p>…</p>
+#    photos:                          facultatif : photos sous le texte de l'avis
+#      - fichier: "nom.jpg"           déposé dans assets/images/avis/
+#        alt: "Ce que montre la photo."
+#        largeur: 1000                dimensions du fichier, en pixels
+#        hauteur: 750
+#
+#  Le champ « texte » est indispensable quand l'avis est une affiche (image ou PDF scanné) :
+#  il reprend toutes ses informations, pour les personnes qui ne peuvent pas lire l'image.
+# =====================================================================
+
+- date: "2026-12-28"
+  type: info
+  theme: vie
+  titre: "France Services : permanence à la mairie le lundi 4 janvier"
+  resume: "De 9 h à 11 h 30, sans rendez-vous et ouvert à tous : une aide pour vos démarches administratives ou numériques. Venez avec vos documents."
+  lien: "/mairie/#france-services"
+  lien_texte: "France Services à Collandres et à Riom-ès-Montagnes"
+  texte: |
+    <p><strong>Permanence Maison France Services</strong></p>
+    <p>Besoin d'aide pour vos démarches administratives ou numériques&nbsp;? La Maison France Services tient une permanence à la <strong>mairie de Collandres</strong>&nbsp;:</p>
+    <ul>
+      <li><strong>lundi 4&nbsp;janvier</strong>&nbsp;;</li>
+      <li><strong>de 9&nbsp;h à 11&nbsp;h&nbsp;30</strong>&nbsp;;</li>
+      <li><strong>mairie de Collandres</strong>&nbsp;;</li>
+      <li><strong>sans rendez-vous</strong>&nbsp;;</li>
+      <li><strong>ouvert à tous</strong>.</li>
+    </ul>
+    <p>Venez avec vos documents, on vous accompagne dans vos démarches du quotidien&nbsp;: impôts, santé, retraite, famille, emploi, titres d'identité, démarches en ligne…</p>
+    <p>N'hésitez pas à partager l'information autour de vous&nbsp;!</p>
+
+- date: "2026-12-15"
+  type: info
+  theme: travaux
+  titre: "Rénovation du parc de contention communal"
+  resume: "L'ancien parc, devenu inutilisable, a été réaménagé. Une dizaine d'éleveurs bovins et ovins disposent d'un équipement fonctionnel et sécurisé, notamment pour les montées et les descentes d'estive."
+  lien: "/vie-locale/#estives"
+  lien_texte: "Les estives et les biens de section"
+  texte: |
+    <p>Afin de soutenir l'activité agricole et pastorale sur notre commune, des travaux de rénovation du parc de contention ont été réalisés avec l'accompagnement d'Auvergne Estives, du Parc des volcans d'Auvergne, et de la Région Auvergne-Rhône-Alpes.</p>
+    <p>L'ancien parc, devenu inutilisable, a ainsi été réaménagé afin d'offrir aux éleveurs un équipement fonctionnel et sécurisé, facilitant la manipulation, le chargement et le déchargement des animaux.</p>
+    <p>Cet équipement bénéficiera à une dizaine d'éleveurs bovins et ovins, notamment lors des montées et descentes d'estive.</p>
+    <p>À travers cet aménagement, la commune souhaite accompagner les agriculteurs dans leur travail quotidien, mais également contribuer au maintien du pastoralisme, qui participe pleinement à l'entretien de nos paysages et à la préservation de notre territoire.</p>
+    <p>Ce projet a été réalisé dans le cadre du Plan Pastoral Territorial porté par le Parc naturel régional des Volcans d'Auvergne.</p>
+    <p>Ces travaux ont été rendus possibles grâce au soutien financier de&nbsp;:</p>
+    <ul>
+      <li>la Région Auvergne-Rhône-Alpes&nbsp;;</li>
+      <li>l'Union européenne, à travers le Fonds européen agricole pour le développement rural (FEADER).</li>
+    </ul>
+    <p>Nous remercions l'ensemble des partenaires pour leur soutien et leur accompagnement dans la réalisation de ce projet.</p>
+  photos:
+    - fichier: "2026-12-15-parc-de-contention-vue-generale.jpg"
+      alt: "Le parc de contention rénové, au bord d'une petite route : des barrières métalliques neuves autour d'une dalle de béton, au pied d'un talus boisé en automne."
+      largeur: 1000
+      hauteur: 750
+    - fichier: "2026-12-15-parc-de-contention-entree.jpg"
+      alt: "L'entrée du parc de contention : un couloir bordé de glissières métalliques et de deux petits portillons, sur une dalle de béton."
+      largeur: 750
+      hauteur: 1000
+
+- date: "2026-12-02"
+  type: info
+  theme: vie
+  titre: "Biens de section : réunion d'information le lundi 7 décembre"
+  resume: "Réunion d'information et de concertation sur la gestion et l'avenir des biens communaux et sectionaux, à 14 h à la salle des fêtes, en présence des représentants de la sous-préfecture."
+  pdf: "2026-12-02-biens-de-section-invitation.pdf"
+  lien: "/vie-locale/#estives"
+  lien_texte: "Les estives et les biens de section"
+  texte: |
+    <p><strong>Biens de section&nbsp;: votre présence est essentielle</strong></p>
+    <p>La municipalité invite l'ensemble des habitants à participer à une réunion d'information et de concertation sur la gestion et l'avenir des biens communaux et sectionaux de Collandres, en présence des représentants de la sous-préfecture et des élus municipaux.</p>
+    <p><strong>Lundi 7&nbsp;décembre&nbsp;2026, à 14&nbsp;h, salle des fêtes de Collandres.</strong></p>
+    <p>Plusieurs sujets seront abordés&nbsp;:</p>
+    <ul>
+      <li>la présentation des biens communaux et sectionaux&nbsp;;</li>
+      <li>les droits des membres des sections&nbsp;;</li>
+      <li>la communalisation éventuelle de certaines parcelles&nbsp;;</li>
+      <li>l'élaboration de règlements de gestion et d'attribution de ces biens, notamment des terres agricoles.</li>
+    </ul>
+    <p><strong>La présence du plus grand nombre est particulièrement importante, notamment celle des membres des différentes sections.</strong></p>
+    <p>Cette réunion permettra à chacun de s'informer, de s'exprimer, de poser ses questions et, le cas échéant, de compléter et de signer sur place les documents nécessaires aux démarches envisagées.</p>
+    <p>Nous comptons donc sur votre présence et vous invitons à prendre connaissance du courrier d'invitation ci-joint.</p>
+    <p><strong>La municipalité de Collandres</strong></p>
+    <hr>
+    <p><strong>Le courrier d'invitation</strong></p>
+    <p><strong>Invitation à une réunion d'information et de concertation sur la gestion et l'avenir des biens communaux et sectionaux</strong></p>
+    <p>Madame, Monsieur,</p>
+    <p>La commune de Collandres dispose d'un important patrimoine foncier, constitué de biens communaux et de biens de section.</p>
+    <p>Les biens de section sont constitués de terrains, appartenant à une section de commune. Ces biens sont distincts de ceux appartenant directement à la commune. Les membres des sections disposent de droits de jouissance sur ces biens, dans les conditions prévues par la réglementation, sans en être individuellement propriétaires.</p>
+    <p>Sur notre territoire, ce patrimoine concerne notamment les secteurs suivants&nbsp;:</p>
+    <p><strong>Biens de section&nbsp;:</strong> Alberoche, Chancel, Collandres, Collandres-Soutro, Flageol, Fouroux, La Bade, La Morel, Lapeyre Grosse, Lesgouttes, Lexmialots, Lextrait, Ribeyrolles et Soubeyroux.</p>
+    <p><strong>Biens communaux&nbsp;:</strong> Alberoche, La Chatonnière, Collandres, Fouroux, La Bade et Lesgouttes.</p>
+    <p>Dans le cadre d'une réflexion sur la gestion et la valorisation de ce patrimoine, la municipalité souhaite engager une démarche de concertation avec les habitants et les membres des sections.</p>
+    <p>À ce titre, nous vous invitons à participer à une réunion d'information et d'échanges qui se tiendra&nbsp;: <strong>le 7&nbsp;décembre&nbsp;2026 à 14&nbsp;h à la salle des fêtes</strong>, en présence des représentants de la sous-préfecture de Mauriac.</p>
+    <p>Les différents points abordés lors de cette réunion seront les suivants&nbsp;:</p>
+    <ul>
+      <li>présentation et état des lieux des biens communaux et sectionaux de Collandres&nbsp;;</li>
+      <li>rappel du cadre juridique, des droits des membres des sections et des modalités de gestion de ces biens&nbsp;;</li>
+      <li>présentation et étude des possibilités de transfert de certains biens sectionaux à la commune (communalisation)&nbsp;;</li>
+      <li>projet en vue d'élaboration d'un règlement d'attribution et de gestion des biens sectionaux conservés&nbsp;;</li>
+      <li>projet en vue d'élaboration d'un règlement d'attribution et de gestion des biens communaux.</li>
+    </ul>
+    <p>Cette démarche a pour objectif de clarifier et d'améliorer la gestion de notre patrimoine foncier, de définir des règles d'attribution transparentes et équitables, et d'assurer sa préservation et sa valorisation dans l'intérêt collectif, tout en respectant les droits de chacun.</p>
+    <p>La présence du plus grand nombre est souhaitée afin d'enrichir les échanges, de recueillir vos observations et de construire ensemble les orientations futures.</p>
+    <p>Je vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées.</p>
+    <p>Le Maire, Aurélien Vidal</p>
+
+- date: "2026-12-01"
+  type: info
+  theme: vie
+  titre: "Un nouveau 4×4 pour les services de la commune"
+  resume: "Après plus de trente ans de service, le Toyota de la commune laisse la place à un Isuzu 4×4, équipé d'une cellule atelier, d'un porte-échelle à vérins et d'un treuil."
+  texte: |
+    <p>Pendant plus de 30&nbsp;ans, notre Toyota a accompagné la vie de la commune. Vous l'avez vu parcourir nos routes et nos chemins et, au fil des hivers, participer au déneigement de Collandres. Ces dernières années, il n'était plus utilisé pour déneiger afin de le préserver. Mais le temps a fini par avoir raison de lui et ne pouvait plus passer le contrôle technique.</p>
+    <p>La commune vient donc de s'équiper d'un Isuzu 4×4, aménagé avec une cellule atelier et des rangements. L'agent communal pourra y garder tout le matériel nécessaire à ses interventions, à l'abri des intempéries. Les portes de la cellule se relèvent pour former un auvent et lui offrir un abri lorsqu'il travaille sur le terrain.</p>
+    <p>Le véhicule est aussi équipé d'un porte-échelle à vérins, qui s'abaisse pour permettre à l'agent de prendre ou de ranger l'échelle à hauteur d'homme, puis de la remonter plus facilement sur le toit. Il dispose également d'un treuil à l'avant.</p>
+    <p>Les gyrophares et la signalisation renforcée rendront le véhicule plus visible et contribueront à sécuriser les interventions.</p>
+    <p>Un équipement adapté au travail quotidien de notre agent et aux besoins de la commune.</p>
+  photos:
+    - fichier: "2026-12-01-nouveau-4x4.jpg"
+      alt: "Le nouveau 4×4 blanc de la commune, vu de côté, avec sa cellule atelier et son porte-échelle, garé devant un bâtiment de pierre."
+      largeur: 750
+      hauteur: 1000
+
+- date: "2026-11-30"
+  type: info
+  theme: eau
+  titre: "Réfection du réseau d'eau potable à Lextrait"
+  resume: "167 mètres de canalisation ont été renouvelés en mai 2025 à l'entrée du hameau, pour 22 327,15 € HT, avec une aide du Département de 5 923 €."
+  pdf: "2026-11-30-reseau-eau-potable-lextrait.pdf"
+  lien: "/vie-pratique/#eau"
+  lien_texte: "L'eau potable à Collandres"
+  texte: |
+    <p>En 2025, la commune de Collandres a procédé au renouvellement de 167&nbsp;mètres de canalisation d'eau potable à l'entrée du hameau de Lextrait.</p>
+    <p>Ces travaux ont permis de remplacer une conduite datant des années 1970, sujette à de nombreuses fuites, et de sécuriser durablement l'alimentation en eau potable, notamment au niveau de la traversée de la rivière.</p>
+    <p><strong>Financement de l'opération&nbsp;:</strong></p>
+    <ul>
+      <li>montant des travaux&nbsp;: 22&nbsp;327,15&nbsp;€&nbsp;HT&nbsp;;</li>
+      <li>aide du Département du Cantal&nbsp;: 5&nbsp;923,00&nbsp;€, dans le cadre du Fonds Cantal Solidaire 2025.</li>
+    </ul>
+    <p>La commune de Collandres remercie le Conseil départemental du Cantal pour son soutien financier et son accompagnement dans l'amélioration des infrastructures communales et la préservation de la ressource en eau.</p>
+    <hr>
+    <p><strong>L'affiche (information municipale, travaux 2025)</strong></p>
+    <p>Une vue aérienne montre le tracé de la nouvelle conduite, le long de la route, à l'entrée du hameau. En mai&nbsp;2025, la commune a renouvelé 167&nbsp;mètres de canalisation afin de limiter les fuites et de fiabiliser l'alimentation en eau potable, notamment au niveau de la traversée de la rivière.</p>
+    <p>Avec le soutien financier du Département du Cantal, Fonds Cantal Solidaire 2025.</p>
+
+- date: "2026-11-30"
+  type: info
+  theme: travaux
+  titre: "Travaux Enedis dans le bourg, du 1er au 30 décembre"
+  resume: "Stationnement interdit au droit du chantier et circulation ponctuellement restreinte, pendant des travaux de raccordement électrique."
+  lien: "/affichage-legal/#ar-021-2026"
+  lien_texte: "L'arrêté municipal AR_021_2026"
+  texte: |
+    <p>Dans le cadre de travaux de raccordement électrique réalisés par la société Constructel pour le compte d'Enedis, un arrêté municipal réglemente temporairement le stationnement et la circulation dans le bourg, du 1<sup>er</sup> au 30&nbsp;décembre&nbsp;2026 inclus.</p>
+    <p>Le stationnement sera interdit au droit du chantier et la circulation pourra être ponctuellement restreinte pendant les interventions.</p>
+    <p>Merci de votre compréhension.</p>
+    <p>Le Maire.</p>
+
+- date: "2026-11-30"
+  type: info
+  theme: travaux
+  titre: "Rue du Toinou fermée les 5 et 6 décembre"
+  resume: "Circulation et stationnement interdits dans la rue du Toinou, à l'occasion du Téléthon et du marché de Noël organisés par le comité des fêtes."
+  lien: "/affichage-legal/#ar-022-2026"
+  lien_texte: "L'arrêté municipal AR_022_2026"
+  texte: |
+    <p>À l'occasion du Téléthon et du Marché de Noël organisés par le Comité des fêtes de Collandres, un arrêté municipal interdit la circulation et le stationnement dans la rue du Toinou, du samedi 5 au dimanche 6&nbsp;décembre&nbsp;2026 inclus.</p>
+    <p>Merci de votre compréhension.</p>
+    <p>Le Maire.</p>
+
+- date: "2026-11-21"
+  type: info
+  theme: vie
+  titre: "L'épicier ambulant passe désormais le vendredi matin"
+  resume: "À partir du début du mois de décembre, l'épicier ambulant ne passe plus le samedi, mais le vendredi matin, aux mêmes horaires."
+  lien: "/vie-locale/#commerces"
+  lien_texte: "Commerces et services"
+  texte: |
+    <p><strong>Changement de jour de passage de l'épicier</strong></p>
+    <p>À partir du début du mois de décembre, votre épicier ambulant ne passera plus le samedi, mais le <strong>vendredi matin</strong>, aux mêmes horaires.</p>
+    <p>Merci de votre compréhension&nbsp;!</p>
+
+- date: "2026-11-09"
+  type: info
+  theme: vie
+  titre: "Les bons gestes du tri"
+  resume: "Tous les emballages, bien vidés et en vrac, vont dans le point d'apport volontaire jaune, avec les papiers et les cartons pliés ou coupés."
+  pdf: "2026-11-09-bons-gestes-du-tri.pdf"
+  lien: "/vie-pratique/#dechets"
+  lien_texte: "Les déchets et la déchetterie"
+  texte: |
+    <p>Nous relayons les consignes de tri de la Communauté de communes du Pays Gentiane qui vous rappelle les bons gestes à adopter pour le tri des emballages.</p>
+    <p>Le tri, c'est simple… à condition d'adopter les bons gestes&nbsp;!</p>
+    <p>Dans le PAV (point d'apport volontaire) jaune, tous les emballages recyclables sont les bienvenus&nbsp;:</p>
+    <ul>
+      <li><strong>en plastique</strong>&nbsp;: bouteilles, flacons, pots, barquettes, sachets, films plastique, tubes…&nbsp;;</li>
+      <li><strong>en métal</strong>&nbsp;: canettes, boîtes de conserve, barquettes en aluminium, sprays, capsules&nbsp;;</li>
+      <li><strong>en carton</strong>&nbsp;: briques alimentaires, boîtes, sacs, cartonnettes…&nbsp;;</li>
+      <li>ainsi que <strong>tous les papiers</strong> et <strong>les cartons</strong> (pliés ou coupés).</li>
+    </ul>
+    <p>Un geste essentiel&nbsp;: déposez vos emballages en vrac, directement dans le PAV jaune, sans sac.</p>
+    <p>Quelques bons réflexes à retenir&nbsp;:</p>
+    <ul>
+      <li>Inutile de laver les emballages&nbsp;: il suffit de bien les vider.</li>
+      <li>Ne les emboîtez pas les uns dans les autres&nbsp;: les déchets sont à déposer séparés les uns des autres.</li>
+      <li>N'écrasez pas les bouteilles en plastique&nbsp;: pour que le tri soit efficace, les déchets doivent garder leur forme originale.</li>
+    </ul>
+    <p>Affiche du SYTEC, le syndicat des territoires de l'Est Cantal.</p>
+
+- date: "2026-10-04"
+  type: info
+  theme: travaux
+  titre: "Travaux sur les réseaux télécoms jusqu'au 3 février 2027"
+  resume: "Implantation de poteaux à Lagarde-E, à La Morel et rue des Montagnes. La circulation est maintenue, avec un alternat manuel selon les besoins du chantier."
+  lien: "/affichage-legal/#ar-016-2026"
+  lien_texte: "L'arrêté municipal AR_016_2026"
+  texte: |
+    <p><strong>Circulation temporairement réglementée</strong></p>
+    <p>Des travaux d'implantation de poteaux télécoms seront réalisés par l'entreprise 3P-C pour le compte de NGE dans les secteurs suivants&nbsp;:</p>
+    <ul>
+      <li>Lagarde-E&nbsp;;</li>
+      <li>lieu-dit La Morel&nbsp;;</li>
+      <li>rue des Montagnes.</li>
+    </ul>
+    <p>Du 6&nbsp;octobre&nbsp;2026 au 3&nbsp;février&nbsp;2027, la circulation pourra être temporairement réglementée pendant les interventions.</p>
+    <p>La circulation sera maintenue, avec un alternat manuel selon les besoins du chantier.</p>
+    <p>Merci de respecter la signalisation mise en place et de faire preuve de prudence à proximité des travaux.</p>
+    <p>Merci pour votre compréhension.</p>

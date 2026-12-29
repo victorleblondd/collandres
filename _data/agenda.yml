@@ -1,0 +1,25 @@
+# =====================================================================
+#  AGENDA : LES PROCHAINS RENDEZ-VOUS
+#  Dans l'ordre chronologique (le plus proche en haut).
+#  Un rendez-vous disparaît tout seul du site le lendemain de son dernier jour.
+#  La rubrique « À ne pas manquer » de l'accueil n'apparaît que s'il y a des rendez-vous à venir.
+#
+#  - date: "AAAA-MM-JJ"          premier jour
+#    fin: "AAAA-MM-JJ"           facultatif : dernier jour (si plusieurs jours)
+#    quand: "Samedi 17 octobre"  la date, telle qu'elle s'affiche
+#    heure: "14 h"               facultatif
+#    titre: "Nom du rendez-vous"
+#    detail: "Une phrase."       facultatif
+#    lieu: "Place de l'Église"   facultatif
+#    lien: "/vie-locale/"        facultatif : page du site qui en parle
+#
+#  Quand il n'y a plus aucun rendez-vous, remplacer toute la liste par une ligne :  []
+# =====================================================================
+
+- date: "2027-01-04"
+  quand: "Lundi 4 janvier"
+  heure: "de 9 h à 11 h 30"
+  titre: "Permanence France Services"
+  detail: "Une aide pour vos démarches administratives ou numériques, sans rendez-vous."
+  lieu: "Mairie de Collandres"
+  lien: "/mairie/#france-services"

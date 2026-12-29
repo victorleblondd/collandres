@@ -1,0 +1,53 @@
+# Fichiers que GitHub va chercher automatiquement et ajouter au site
+# (programme : outils/recuperer_fichiers.py, lancé par .github/workflows/recuperer-fichiers.yml).
+#
+# Une ligne par fichier :
+#   adresse-source   chemin-dans-le-site   [largeur maximale]   [rognage en bas, en %]   [rognage à gauche, en %]
+# - Si le chemin se termine par .pdf et que la source est une image (affiche), elle est convertie en PDF A4.
+#   Plusieurs images séparées par « | » (sans espace) donnent un PDF de plusieurs pages.
+#   Une image haute qui contient deux pages se coupe avec « #haut-bas », en % de sa hauteur :
+#   adresse#0-62|adresse#62-100 donne un PDF de deux pages.
+#   « ;masque=gauche-haut-droite-bas » (en % aussi) recouvre une zone, par exemple un nom de personne.
+# - Pour une photo .jpg : la troisième colonne donne la largeur maximale, la quatrième et la cinquième
+#   (facultatives) la part retirée en bas et à gauche de la photo.
+# - Un fichier déjà présent dans le site n'est jamais téléchargé une deuxième fois.
+
+# ----- Photos (Wikimedia Commons) -----
+
+# Accueil et page Découvrir : l'église Saint-Martin (Albin Denooz, CC BY-SA 3.0)
+https://upload.wikimedia.org/wikipedia/commons/c/ca/%C3%89glise_de_Collandres_2867.jpg  assets/images/eglise-saint-martin.jpg  1200
+https://upload.wikimedia.org/wikipedia/commons/c/ca/%C3%89glise_de_Collandres_2867.jpg  assets/images/eglise-saint-martin-800.jpg  800
+
+# Accueil et page Découvrir : le suc de Rond vu du château d'Apchon (Tournasol7, CC BY 4.0),
+# partie droite du panorama « Landscape in Apchon (2) »
+https://upload.wikimedia.org/wikipedia/commons/5/50/Landscape_in_Apchon_%282%29.jpg  assets/images/suc-de-rond.jpg  1600  0  77.5
+
+# ----- Avis de la mairie (Infos & Alertes) -----
+
+# 15 décembre 2026 : photos du parc de contention (mairie de Collandres)
+https://panneau-pocket.s3.gra.perf.cloud.ovh.net/cache/sign_image/1090097916b206f45ae7ce2.45769883-1797287749.jpg/e18d200118230749997be4d6515dc46d  assets/images/avis/2026-12-15-parc-de-contention-vue-generale.jpg  1000
+https://panneau-pocket.s3.gra.perf.cloud.ovh.net/cache/sign_image/16965346336b206f331a8349.10996481-1797287731.jpg/6d7d13c40b1fda98b83d18d1f5604ac7  assets/images/avis/2026-12-15-parc-de-contention-entree.jpg  750
+
+# 2 décembre 2026 : courrier d'invitation à la réunion sur les biens de section
+https://panneau-pocket.s3.gra.perf.cloud.ovh.net/source/sign_pdf/15964812576b1006b3d3ba25.31669467-1796212403.pdf  documents/infos-alertes/2026-12-02-biens-de-section-invitation.pdf
+
+# 1er décembre 2026 : photo du nouveau 4×4 (mairie de Collandres)
+https://panneau-pocket.s3.gra.perf.cloud.ovh.net/cache/sign_image/6122086026b0e6cb474e210.66912002-1796107444.jpg/e9df0fcae323cb0cf59b16486966cc88  assets/images/avis/2026-12-01-nouveau-4x4.jpg  750
+
+# 30 novembre 2026 : réseau d'eau potable à Lextrait
+https://panneau-pocket.s3.gra.perf.cloud.ovh.net/source/sign_pdf/11119647886b0de2329ff6b6.97553578-1796071986.pdf  documents/infos-alertes/2026-11-30-reseau-eau-potable-lextrait.pdf
+
+# 9 novembre 2026 : les bons gestes du tri (affiche du SYTEC)
+https://panneau-pocket.s3.gra.perf.cloud.ovh.net/cache/sign_image/17264357926af1686615fe40.00067490-1794205798.jpg/dfa00a9f32d120caa1e690b975a08166  documents/infos-alertes/2026-11-09-bons-gestes-du-tri.pdf
+
+# ----- Affichage légal -----
+
+# 30 novembre 2026 : arrêté AR_022_2026, rue du Toinou
+https://panneau-pocket.s3.gra.perf.cloud.ovh.net/source/sign_pdf/14096844576b0dc7b38f8f39.56672501-1796065203.pdf  documents/affichage-legal/2026-11-30-arrete-rue-du-toinou.pdf
+
+# 30 novembre 2026 : arrêté AR_021_2026, travaux Enedis dans le bourg
+https://panneau-pocket.s3.gra.perf.cloud.ovh.net/source/sign_pdf/13468391576b0dc7f7ecbf41.50264075-1796065271.pdf  documents/affichage-legal/2026-11-30-arrete-travaux-enedis-bourg.pdf
+
+# 4 octobre 2026 : arrêté AR_016_2026, poteaux télécoms (une seule image pour les deux pages ;
+# le nom du représentant de l'entreprise est masqué)
+https://panneau-pocket.s3.gra.perf.cloud.ovh.net/cache/sign_image/13645327396ac229b16ee838.67473273-1791109553.jpg/42222dac76ec80b725937c8732006218#0-62;masque=60.5-26.2-75.1-27.3|https://panneau-pocket.s3.gra.perf.cloud.ovh.net/cache/sign_image/13645327396ac229b16ee838.67473273-1791109553.jpg/42222dac76ec80b725937c8732006218#63-100  documents/affichage-legal/2026-10-04-arrete-poteaux-telecoms.pdf

@@ -1,0 +1,43 @@
+# Conseil municipal élu le 15 mars 2026 (onze conseillers).
+# Source : Répertoire national des élus (ministère de l'Intérieur), consulté le 29 décembre 2026.
+# Le répertoire donne les noms de famille en majuscules, sans accents : orthographe à confirmer
+# avec la mairie (par exemple « Vereme » ou « Vérème »).
+
+election: "15 mars 2026"
+
+maire:
+  nom: "Aurélien Vidal"
+  fonction: "Maire"
+
+adjoints:
+  - nom: "Yves Vereme"
+    fonction: "1er adjoint"
+  - nom: "Catherine Josselin"
+    fonction: "2e adjointe"
+  - nom: "David Dumas"
+    fonction: "3e adjoint"
+
+# Ordre alphabétique
+conseillers:
+  - "Valérie Basset"
+  - "Odile Coste"
+  - "Jacques Couderc"
+  - "Charles Rodde"
+  - "Renée Roques Malbec"
+  - "Sylvain Sourlier"
+  - "Juliette Vereme"
+
+# Délégué de la commune au conseil communautaire du Pays Gentiane
+# (Répertoire national des élus, conseillers communautaires)
+conseiller_communautaire: "Aurélien Vidal"
+
+# Les séances du conseil municipal (la plus récente en haut), à partir des avis de la mairie.
+# Aucune séance n'a encore été annoncée : la liste est vide ([]).
+#
+# Modèle (remplacer la ligne [] par une ou plusieurs séances) :
+#   - date: "AAAA-MM-JJ"
+#     quand: "Vendredi 15 janvier 2027 à 18 h"
+#     ordre_du_jour:
+#       - "Premier point"
+#       - "Deuxième point"
+seances: []

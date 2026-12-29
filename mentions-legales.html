@@ -1,0 +1,66 @@
+---
+title: "Mentions légales"
+permalink: /mentions-legales/
+description: "Mentions légales, sources, crédits, données personnelles et accessibilité du site de la commune de Collandres."
+---
+{%- assign m = site.data.mairie -%}
+<div class="texte-legal">
+  <section class="bloc" aria-labelledby="titre-editeur">
+    <h2 id="titre-editeur">Éditeur du site</h2>
+    {%- if site.proposition %}
+    <p>Ce site est une <strong>proposition de site internet</strong> pour la commune de Collandres, présentée à la mairie. Il n'est pas, à ce stade, le site officiel de la commune.</p>
+    <p>Auteur de la proposition et directeur de la publication&nbsp;: Victor Leblond.</p>
+    <p>Pour toute démarche, adressez-vous à la mairie de Collandres&nbsp;: {{ m.adresse_ligne1 }}, {{ m.adresse_ligne2 }} · téléphone&nbsp;: <a href="tel:{{ m.telephone_lien }}">{{ m.telephone }}</a> · courriel&nbsp;: <a href="mailto:{{ m.email }}">{{ m.email | replace: "@", "@<wbr>" }}</a>.</p>
+    {%- else %}
+    <p>Commune de Collandres<br>{{ m.nom }}, {{ m.adresse_ligne1 }}, {{ m.adresse_ligne2 }}<br>Téléphone&nbsp;: <a href="tel:{{ m.telephone_lien }}">{{ m.telephone }}</a> · Courriel&nbsp;: <a href="mailto:{{ m.email }}">{{ m.email | replace: "@", "@<wbr>" }}</a></p>
+    <p>Directeur de la publication&nbsp;: Victor Leblond.</p>
+    {%- endif %}
+  </section>
+
+  <section class="bloc" aria-labelledby="titre-hebergement">
+    <h2 id="titre-hebergement">Hébergement</h2>
+    <p>GitHub, Inc. (service GitHub Pages), 88 Colin P. Kelly Jr. Street, San Francisco, CA&nbsp;94107, États-Unis.</p>
+  </section>
+
+  <section class="bloc" aria-labelledby="titre-sources">
+    <h2 id="titre-sources">Sources des contenus</h2>
+    <ul>
+      <li>Les informations publiées par la mairie de Collandres, pour les avis, l'affichage légal et les coordonnées (relevées le 29&nbsp;décembre&nbsp;2026)&nbsp;; l'annuaire de l'administration Service-Public (fiche modifiée le 27&nbsp;octobre&nbsp;2026), pour les coordonnées et les horaires.</li>
+      <li>Le Répertoire national des élus (ministère de l'Intérieur, consulté le 29&nbsp;décembre&nbsp;2026), pour le conseil municipal et le conseil communautaire&nbsp;; la base nationale des intercommunalités (Banatic), pour les groupements dont la commune est membre.</li>
+      <li>L'Insee, pour la population (154&nbsp;habitants, population municipale 2025)&nbsp;; le Journal officiel et le répertoire Sirene, pour les associations&nbsp;; l'AFM-Téléthon et l'office de tourisme, pour les animations de décembre&nbsp;2026.</li>
+      <li>L'API Découpage administratif (geo.api.gouv.fr), pour la superficie et la communauté de communes&nbsp;; l'IGN, pour l'altitude du bourg et du suc de Rond&nbsp;; Wikipédia, pour les altitudes extrêmes, les communes voisines, le nom occitan, Espinasse, la cascade du pont d'Aptier et la carrière de Chadefaux.</li>
+      <li>Le ministère de la Santé (contrôle sanitaire de l'eau, base Hub'Eau), pour l'eau potable&nbsp;; VigiEau, le site de l'État, pour les restrictions liées à la sécheresse (consultés le 29&nbsp;décembre&nbsp;2026).</li>
+      <li>Le ministère de la Culture, pour l'église Saint-Martin (notice Mérimée <a href="https://pop.culture.gouv.fr/notice/merimee/PA00093498" rel="noopener">PA00093498</a>), et les sites Monumentum et Geneawiki, d'après la base Palissy, pour son mobilier protégé.</li>
+      <li>L'office de tourisme Destination Haut Cantal, pour la grotte de la Bade, les randonnées et son bureau de Riom-ès-Montagnes&nbsp;; Cantal Destination et Gîtes de France, pour les hébergements.</li>
+      <li>Déribier du Châtelet, <cite>Dictionnaire statistique du département du Cantal</cite>, 1824, p.&nbsp;100-101&nbsp;; Émile Amé, <cite>Dictionnaire topographique du département du Cantal</cite>, 1897, p.&nbsp;142-143, pour l'histoire de la commune&nbsp;; Marie-Claire Simon-Coste, «&nbsp;Les montagnes d'Auvergne avant la vie pastorale actuelle. Villages désertés et paysage fossile de la commune de Collandres (Cantal)&nbsp;», <cite>Revue archéologique du Centre de la France</cite>, 1988 (référence citée).</li>
+      <li>La communauté de communes du Pays Gentiane et la commune de Menet, pour France Services, le tri, la déchetterie et le transport à la demande&nbsp;; l'annuaire de l'éducation, pour l'école et le collège&nbsp;; Service-Public, pour la gendarmerie.</li>
+    </ul>
+  </section>
+
+  <section class="bloc" aria-labelledby="titre-credits">
+    <h2 id="titre-credits">Crédits</h2>
+    <p>Photographie de l'église Saint-Martin (accueil et page Découvrir)&nbsp;: Albin Denooz, <a href="https://commons.wikimedia.org/wiki/File:%C3%89glise_de_Collandres_2867.jpg" rel="noopener">Wikimedia Commons</a>, licence <a href="https://creativecommons.org/licenses/by-sa/3.0/deed.fr" rel="noopener">CC BY-SA 3.0</a>, image réduite.</p>
+    <p>Photographie du suc de Rond vu du château d'Apchon (accueil et page Découvrir)&nbsp;: Tournasol7, «&nbsp;Landscape in Apchon (2)&nbsp;», <a href="https://commons.wikimedia.org/wiki/File:Landscape_in_Apchon_(2).jpg" rel="noopener">Wikimedia Commons</a>, licence <a href="https://creativecommons.org/licenses/by/4.0/deed.fr" rel="noopener">CC BY 4.0</a>, image recadrée (partie droite du panorama) et réduite.</p>
+    <p>Photographies des avis (parc de contention, nouveau 4×4)&nbsp;: mairie de Collandres.</p>
+    <p>Blason du Cantal&nbsp;: dessin de Gretaz et contributeurs, <a href="https://commons.wikimedia.org/wiki/File:Blason_d%C3%A9partement_fr_Cantal.svg" rel="noopener">Wikimedia Commons</a>, licence <a href="https://creativecommons.org/licenses/by-sa/3.0/deed.fr" rel="noopener">CC BY-SA 3.0</a>, image adaptée.</p>
+  </section>
+
+  <section class="bloc" id="donnees" aria-labelledby="titre-donnees">
+    <h2 id="titre-donnees">Données personnelles</h2>
+    <p>Ce site ne comporte ni formulaire, ni cookie, ni outil de mesure d'audience. L'hébergeur peut enregistrer des données techniques de connexion, comme l'adresse IP, pour assurer la sécurité du service.</p>
+    <p>Pour toute question, contactez la mairie.</p>
+  </section>
+
+  <section class="bloc" id="accessibilite" aria-labelledby="titre-accessibilite">
+    <h2 id="titre-accessibilite">Accessibilité</h2>
+    {%- if site.proposition %}
+    <p>Une fois adopté par la commune, ce site devra être rendu accessible, conformément à l'article&nbsp;47 de la loi n°&nbsp;2005-102 du 11&nbsp;février&nbsp;2005.</p>
+    {%- else %}
+    <p>La commune de Collandres s'engage à rendre son site accessible, conformément à l'article&nbsp;47 de la loi n°&nbsp;2005-102 du 11&nbsp;février&nbsp;2005.</p>
+    {%- endif %}
+    <p><strong>État de conformité&nbsp;: non conforme.</strong> Aucun audit de conformité au référentiel général d'amélioration de l'accessibilité (RGAA) n'a encore été réalisé.</p>
+    <p>Les avis et les documents publiés en PDF sont aussi donnés en texte, sur les pages <a href="{{ '/infos-alertes/' | relative_url }}">Infos &amp; Alertes</a> et <a href="{{ '/affichage-legal/' | relative_url }}">Affichage légal</a>.</p>
+    <p>Si vous n'arrivez pas à accéder à un contenu, contactez la mairie au <a href="tel:{{ m.telephone_lien }}">{{ m.telephone }}</a> ou à <a href="mailto:{{ m.email }}">{{ m.email | replace: "@", "@<wbr>" }}</a>&nbsp;: il vous sera transmis sous une autre forme.</p>
+    <p>Si vous n'obtenez pas de réponse satisfaisante, vous pouvez saisir le <a href="https://www.defenseurdesdroits.fr" rel="noopener">Défenseur des droits</a>.</p>
+  </section>
+</div>
